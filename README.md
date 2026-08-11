@@ -1,8 +1,6 @@
 <div align="center">
 
-<h1>
-  <span style="color:#e8eaf0">VELOR</span><span style="color:#d4a24e">U</span><span style="color:#e8eaf0">M</span>
-</h1>
+![Velorum](./assets/velorum-banner.svg)
 
 [Website](https://velorum.cc) · [Contact](mailto:team@velorum.cc)
 

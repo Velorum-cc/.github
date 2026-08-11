@@ -1,0 +1,36 @@
+<svg width="1200" height="300" viewBox="0 0 1200 300" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1200" height="300" fill="#0b0f1d"/>
+
+  <!-- scattered stars -->
+  <g fill="#3a4560">
+    <circle cx="80" cy="40" r="2"/>
+    <circle cx="200" cy="80" r="1.5"/>
+    <circle cx="340" cy="30" r="2"/>
+    <circle cx="1000" cy="50" r="2"/>
+    <circle cx="1100" cy="100" r="1.5"/>
+    <circle cx="60" cy="220" r="1.5"/>
+    <circle cx="150" cy="260" r="2"/>
+    <circle cx="1050" cy="240" r="1.5"/>
+    <circle cx="1150" cy="200" r="2"/>
+    <circle cx="900" cy="30" r="1.5"/>
+    <circle cx="700" cy="260" r="1.5"/>
+    <circle cx="500" cy="20" r="1.5"/>
+  </g>
+
+  <!-- constellation line, echoing landing page -->
+  <g stroke="#3a4560" stroke-width="1.5" fill="none">
+    <polyline points="1000,230 1060,180 1140,190"/>
+  </g>
+  <g fill="#d4a24e">
+    <circle cx="1000" cy="230" r="4"/>
+    <circle cx="1060" cy="180" r="4"/>
+    <circle cx="1140" cy="190" r="4"/>
+  </g>
+
+  <!-- wordmark -->
+  <text x="600" y="175" text-anchor="middle"
+        font-family="'JetBrains Mono','Courier New',monospace"
+        font-size="96" font-weight="700" letter-spacing="6">
+    <tspan fill="#e8eaf0">VELOR</tspan><tspan fill="#d4a24e">U</tspan><tspan fill="#e8eaf0">M</tspan><tspan fill="#5a6478" font-size="56">.CC</tspan>
+  </text>
+</svg>
