@@ -1,6 +1,6 @@
 <div align="center">
 
-![Velorum](./assets/velorum-banner.svg)
+![Velorum](../assets/velorum-banner.svg)
 
 [Website](https://velorum.cc) · [Contact](mailto:team@velorum.cc)
 
